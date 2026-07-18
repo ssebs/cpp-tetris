@@ -1,1 +1,5 @@
 *.exe
+
+# CMake out-of-source build directory (throwaway, regenerated any time)
+/build/
+.cache

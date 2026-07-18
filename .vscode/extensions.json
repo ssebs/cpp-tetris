@@ -1,0 +1,9 @@
+{
+  // A fresh clone gets prompted to install these. All three are on Open VSX,
+  // so they work in VSCodium (unlike Microsoft's proprietary C/C++ extension).
+  "recommendations": [
+    "llvm-vs-code-extensions.vscode-clangd", // IntelliSense (reads compile_commands.json)
+    "vadimcn.vscode-lldb",                   // CodeLLDB — the F5 debugger
+    "ms-vscode.cmake-tools"                  // optional: preset picker + build buttons
+  ]
+}

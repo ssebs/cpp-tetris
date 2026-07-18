@@ -1,0 +1,18 @@
+{
+  // What F5 does. "type": "lldb" is provided by the CodeLLDB extension
+  // (the open-source debugger that works in VSCodium).
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug tetris (F5)",
+      "type": "lldb",
+      "request": "launch",
+      // Build output. On Windows this becomes build/Debug/tetris.exe.
+      "program": "${workspaceFolder}/build/tetris",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      // Build the Debug target first — no stale binaries, real -g symbols.
+      "preLaunchTask": "cmake: build (debug)"
+    }
+  ]
+}

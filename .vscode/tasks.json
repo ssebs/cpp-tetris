@@ -1,0 +1,17 @@
+{
+  // Tasks the editor can run. F5's launch.json calls the build task below
+  // before launching, so hitting F5 always debugs a fresh Debug build.
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "cmake: build (debug)",
+      "type": "shell",
+      // configure (cheap/incremental after the first run) then build the
+      // "debug" preset from CMakePresets.json.
+      "command": "cmake --preset debug && cmake --build --preset debug",
+      "group": { "kind": "build", "isDefault": true },
+      // Parse gcc/clang errors into the Problems panel.
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}
